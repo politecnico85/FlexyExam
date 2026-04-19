@@ -1,0 +1,8 @@
+{
+  "pregunta_numero": 42,
+  "pregunta": "...",
+  "es_seleccion_multiple": true,
+  "opciones": { "A": "...", "B": "..." },
+  "respuesta_correcta": "A, C",
+  "dificultad": "Intermedio"
+}

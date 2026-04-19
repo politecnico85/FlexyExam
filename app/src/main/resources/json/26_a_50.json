@@ -1,0 +1,324 @@
+[
+  {
+    "pregunta_numero": 26,
+    "pregunta": "When a user clicks a link and receives an Access Denied message, which two statements are true about the security configuration?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "The application has no security roles.",
+      "B": "No security realm is configured.",
+      "C": "The user account has expired.",
+      "D": "The user exists in an authentication provider.",
+      "E": "A security policy is attached to the URL."
+    },
+    "respuesta_correcta": "D, E"
+  },
+  {
+    "pregunta_numero": 27,
+    "pregunta": "To analyze HTTP session count and heap size together, which three steps should you take?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Create a custom view.",
+      "B": "Start the JVM Runtime view.",
+      "C": "Drag metrics into charts in the same view.",
+      "D": "Access the Monitoring Dashboard.",
+      "E": "Click the application's Monitoring tab."
+    },
+    "respuesta_correcta": "C, D, E"
+  },
+  {
+    "pregunta_numero": 28,
+    "pregunta": "Which two steps can verify a data source’s availability when an application fails?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Launch JDBC Diagnostics utility.",
+      "B": "Verify Dependencies attribute.",
+      "C": "View JNDI tree in the console.",
+      "D": "Verify application and data source targets."
+    },
+    "respuesta_correcta": "C, D"
+  },
+  {
+    "pregunta_numero": 29,
+    "pregunta": "Which three statements are true about default WebLogic proxy behavior?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Pins client to server when session cookie exists.",
+      "B": "Fails over if connection times out.",
+      "C": "Uses CPU-based load balancing.",
+      "D": "Dynamically learns cluster members.",
+      "E": "Always uses SSL.",
+      "F": "Replicates sessions to backup proxy."
+    },
+    "respuesta_correcta": "A, B, D"
+  },
+  {
+    "pregunta_numero": 30,
+    "pregunta": "When is the managed server directory created?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "When the server is defined.",
+      "B": "When the domain is created.",
+      "C": "When the admin server starts.",
+      "D": "When the managed server starts first time."
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "pregunta_numero": 31,
+    "pregunta": "Which two metrics monitor unicast communication in a cluster?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Groups",
+      "B": "Master",
+      "C": "Backup server",
+      "D": "Session Replicas",
+      "E": "Local Group Leader"
+    },
+    "respuesta_correcta": "A, E"
+  },
+  {
+    "pregunta_numero": 32,
+    "pregunta": "Which two tools help identify what process is listening on a port?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "pmap",
+      "B": "lsof",
+      "C": "netstat",
+      "D": "pstat",
+      "E": "portinfo"
+    },
+    "respuesta_correcta": "B, C"
+  },
+  {
+    "pregunta_numero": 33,
+    "pregunta": "How can all servers bind to the same domain name in a dynamic cluster?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Use a macro in listen address.",
+      "B": "Assign servers to different machines.",
+      "C": "Create multiple templates.",
+      "D": "Update listen address prefix."
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "pregunta_numero": 34,
+    "pregunta": "What does the startWebLogic.sh script in the domain root do?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Starts a machine.",
+      "B": "Starts Node Manager.",
+      "C": "Starts a managed server.",
+      "D": "Calls startWebLogic.sh in domain bin.",
+      "E": "Calls startManagedWebLogic.sh."
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "pregunta_numero": 35,
+    "pregunta": "Which two elements must be unique for a server network channel?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Tunneling enabled",
+      "B": "Listen address",
+      "C": "Listen port",
+      "D": "Outbound enabled",
+      "E": "Channel weight"
+    },
+    "respuesta_correcta": "B, C"
+  },
+  {
+    "pregunta_numero": 36,
+    "pregunta": "Which two reasons justify defining machines in WebLogic?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Machines can be proxies.",
+      "B": "Required for Node Manager configuration.",
+      "C": "Required to reference servers.",
+      "D": "Machines are mandatory units.",
+      "E": "Used for session replication decisions.",
+      "F": "Used by load balancers."
+    },
+    "respuesta_correcta": "B, E"
+  },
+  {
+    "pregunta_numero": 37,
+    "pregunta": "How can transaction recovery work with default store after a crash?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Not possible without JDBC store.",
+      "B": "Requires clustering.",
+      "C": "Works by default.",
+      "D": "Store must be on shared storage.",
+      "E": "Copy store from admin server."
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "pregunta_numero": 38,
+    "pregunta": "Which two changes are mandatory to scale out a non-dynamic cluster?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "New deployment plan.",
+      "B": "Create a new machine.",
+      "C": "Create a new server.",
+      "D": "Add server to cluster.",
+      "E": "Add server to machine.",
+      "F": "Add cluster to machine."
+    },
+    "respuesta_correcta": "B, C"
+  },
+  {
+    "pregunta_numero": 39,
+    "pregunta": "Which two statements are true about upgrading to WebLogic 12c?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Current version must be 9.0+.",
+      "B": "Domain Upgrade Wizard is removed.",
+      "C": "Start script customizations must be reapplied.",
+      "D": "Admin server files must be updated."
+    },
+    "respuesta_correcta": "B, C"
+  },
+  {
+    "pregunta_numero": 40,
+    "pregunta": "What happens to Node Manager after upgrading from 10.3.6 to 12c?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "No change.",
+      "B": "Runs in per-machine mode.",
+      "C": "Runs in per-domain mode.",
+      "D": "Selected via Reconfiguration Wizard."
+    },
+    "respuesta_correcta": "C"
+  },
+  {
+    "pregunta_numero": 41,
+    "pregunta": "Which three statements about Opatch are true?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Each patch has a README.",
+      "B": "Opatch lists applied patches.",
+      "C": "Opatch is GUI based.",
+      "D": "Opatch requires a JDK.",
+      "E": "Opatch must be downloaded separately.",
+      "F": "Patches include Opatch."
+    },
+    "respuesta_correcta": "A, B, D"
+  },
+  {
+    "pregunta_numero": 42,
+    "pregunta": "Which three actions can be done in RDBMS Security Store configuration?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Create database tables.",
+      "B": "Execute SQL scripts manually.",
+      "C": "Populate LDAP users.",
+      "D": "Test DB connection.",
+      "E": "Allocate tablespace."
+    },
+    "respuesta_correcta": "A, C, D"
+  },
+  {
+    "pregunta_numero": 43,
+    "pregunta": "Which two statements are true about GridLink Fast Connection Failover?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Uses Oracle Notification Service.",
+      "B": "Uses low network timeouts.",
+      "C": "Eliminates polling.",
+      "D": "Requires ONS configuration.",
+      "E": "Works with any Oracle driver."
+    },
+    "respuesta_correcta": "A, D"
+  },
+  {
+    "pregunta_numero": 44,
+    "pregunta": "Which three conditions must be true to start a managed server from console?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Server assigned to a machine.",
+      "B": "Node Manager on admin machine.",
+      "C": "Node Manager on managed server machine.",
+      "D": "One-way SSL required.",
+      "E": "Node Manager configured for machine.",
+      "F": "Must be Java-based Node Manager."
+    },
+    "respuesta_correcta": "A, C, E"
+  },
+  {
+    "pregunta_numero": 45,
+    "pregunta": "Which two statements about data sources are true?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Targeted to domain.",
+      "B": "Bound in server JNDI.",
+      "C": "Based on JMS.",
+      "D": "Contain connection pool.",
+      "E": "Domain requires one data source."
+    },
+    "respuesta_correcta": "B, D"
+  },
+  {
+    "pregunta_numero": 46,
+    "pregunta": "How do you view inherited attributes of a dynamic server?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Use Console server link.",
+      "B": "Use weblogic.Deployer.",
+      "C": "Attributes are not inherited.",
+      "D": "Use WLST."
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "pregunta_numero": 47,
+    "pregunta": "How can replication stay within the same building?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Disable dynamic server list.",
+      "B": "Use multicast.",
+      "C": "Configure cookie parameters.",
+      "D": "Configure replication groups."
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "pregunta_numero": 48,
+    "pregunta": "Which setting supports transactions updating multiple databases?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Enable XA interface.",
+      "B": "No configuration needed.",
+      "C": "Split transactions.",
+      "D": "Use XA drivers.",
+      "E": "Enable two-phase commit."
+    },
+    "respuesta_correcta": "E"
+  },
+  {
+    "pregunta_numero": 49,
+    "pregunta": "How can you verify available heap memory?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Debug > Heap tab.",
+      "B": "Debug > Health tab.",
+      "C": "Monitoring > Health.",
+      "D": "Monitoring > Threads.",
+      "E": "Monitoring > Performance."
+    },
+    "respuesta_correcta": "E"
+  },
+  {
+    "pregunta_numero": 50,
+    "pregunta": "Which control flag should be used for ldap1 authentication provider?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Required",
+      "B": "Requisite",
+      "C": "Sufficient",
+      "D": "Optional"
+    },
+    "respuesta_correcta": "C"
+  }
+]

@@ -1,0 +1,144 @@
+[
+  {
+    "pregunta_numero": 76,
+    "pregunta": "Users complain that shopping cart data disappears before completing orders. Which metric is most relevant?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Average execution time",
+      "B": "Session timeout",
+      "C": "Current session count",
+      "D": "High session count",
+      "E": "Cookie domain"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 77,
+    "pregunta": "Transactions timeout during the second phase of two-phase commit. Which JTA attribute should be increased?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Timeout seconds",
+      "B": "Abandon Timeout seconds",
+      "C": "Before completion iteration limit",
+      "D": "Checkpoint interval seconds",
+      "E": "Unregister resource grace period"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 78,
+    "pregunta": "Which solution best handles different workloads across multiple applications?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Separate proxy per application",
+      "B": "Dedicated server per application",
+      "C": "Separate Node Manager per application",
+      "D": "Separate cluster per application"
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "pregunta_numero": 79,
+    "pregunta": "Which optional JTA transaction attribute helps troubleshooting?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Name",
+      "B": "ID",
+      "C": "Marked for rollback",
+      "D": "Status"
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "pregunta_numero": 80,
+    "pregunta": "Which two statements are true when restarting a failed standalone managed server?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Always kill old process first",
+      "B": "Server can migrate automatically to new hardware",
+      "C": "Node Manager can restart the server",
+      "D": "Run the start script again"
+    },
+    "respuesta_correcta": "C, D"
+  },
+  {
+    "pregunta_numero": 81,
+    "pregunta": "Which tool is used to create managed server templates?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "unpack",
+      "B": "Configuration Wizard",
+      "C": "Administration Console",
+      "D": "WLST",
+      "E": "appc",
+      "F": "pack"
+    },
+    "respuesta_correcta": "F"
+  },
+  {
+    "pregunta_numero": 82,
+    "pregunta": "Which two statements about replication channels are true?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Used only for heartbeats",
+      "B": "Must exist on each server",
+      "C": "Persist sessions if missing",
+      "D": "Used for stateful session replication",
+      "E": "Cannot use secure protocol"
+    },
+    "respuesta_correcta": "B, D"
+  },
+  {
+    "pregunta_numero": 83,
+    "pregunta": "Which three statements are true when creating managed servers?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Server must be assigned to a machine",
+      "B": "Server must have a listen port",
+      "C": "Server name cannot be changed",
+      "D": "Server can use a server template",
+      "E": "Duplicate names allowed",
+      "F": "Server must have a listen address"
+    },
+    "respuesta_correcta": "A, B, F"
+  },
+  {
+    "pregunta_numero": 84,
+    "pregunta": "An application is in NEW state after deployment. What does this mean?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Application is available but unused",
+      "B": "Server is in standby mode",
+      "C": "Target server is not running",
+      "D": "Application deployment is in progress"
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "pregunta_numero": 85,
+    "pregunta": "Why does total transaction count differ from committed plus rolled-back counts?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Includes heuristic completions",
+      "B": "Includes in-progress transactions",
+      "C": "Includes local and distributed transactions",
+      "D": "Includes only transaction log entries"
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "pregunta_numero": 86,
+    "pregunta": "Which ports will two dynamic servers bind to if base port is 8101 and calculated ports are enabled?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "8101",
+      "B": "8102",
+      "C": "8103",
+      "D": "8100",
+      "E": "8104"
+    },
+    "respuesta_correcta": "A, D"
+  },
+  {
+    "pregunta_numero": 87,
+    "pregunta": "Which action improves performance while maintaining session HA?",

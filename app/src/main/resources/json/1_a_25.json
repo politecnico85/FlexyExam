@@ -1,0 +1,325 @@
+[
+  {
+    "pregunta_numero": 1,
+    "pregunta": "You are using the Configuration Wizard to create a new domain that will consist of a cluster of three managed servers along with an instance of WebLogic server acting as HTTP proxy to distribute traffic to the cluster. Which three steps should you perform with the Configuration Wizard?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Create one Cluster.",
+      "B": "Install Oracle HTTP Server.",
+      "C": "Create one Coherence server.",
+      "D": "Create four managed servers.",
+      "E": "Assign three servers to a cluster.",
+      "F": "Specify a proxy port for the administration server."
+    },
+    "respuesta_correcta": "A, D, E"
+  },
+  {
+    "pregunta_numero": 2,
+    "pregunta": "You decide to use a database to store WebLogic Server transaction logs for a managed server. Which two steps are required to configure this?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Under the managed server's Services configuration select JDBC as the type for the transaction log store.",
+      "B": "Under the managed server's Services configuration select Disable the Default Store.",
+      "C": "Create a non-XA data source in the domain for the database transaction log.",
+      "D": "Create an XA data source in the domain for the database transaction log."
+    },
+    "respuesta_correcta": "A, C"
+  },
+  {
+    "pregunta_numero": 3,
+    "pregunta": "Which session persistence type is invalid?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Async_replicated",
+      "B": "async_jdbc",
+      "C": "replicated",
+      "D": "async_memory",
+      "E": "cookie",
+      "F": "file",
+      "G": "replicated_if_clustered"
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "pregunta_numero": 4,
+    "pregunta": "An administrator says you do not need to back up the domain files on a machine on which only managed servers run. Select the best explanation.",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "The domain files can be re-created with pack and unpack utilities.",
+      "B": "Except when using embedded LDAP.",
+      "C": "Except for applications deployed to managed servers.",
+      "D": "Domain files must always be backed up manually."
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "pregunta_numero": 5,
+    "pregunta": "Which statement is true about stopping Node Manager?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Stopping Node Manager stops managed servers.",
+      "B": "Node Manager can be killed using OS commands.",
+      "C": "Node Manager must be stopped using a script.",
+      "D": "It can be stopped from the Admin Console.",
+      "E": "Admin Server enters ADMIN mode if Node Manager stops.",
+      "F": "Managed servers enter ADMIN mode if Node Manager stops."
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 6,
+    "pregunta": "Why is it wrong to use a non-XA driver with one-phase commit in a global transaction?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "XA drivers are required for global transactions.",
+      "B": "One-phase commit always causes heuristic errors.",
+      "C": "One-phase commit processes resources last.",
+      "D": "One-phase commit allows only one resource in a global transaction."
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "pregunta_numero": 7,
+    "pregunta": "When creating a dynamic cluster, which three supported machine distribution configurations exist?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Use a single machine.",
+      "B": "Use all machines in a subnet.",
+      "C": "Use all machines in the domain.",
+      "D": "Use a percentage of machines in the domain.",
+      "E": "Use machines whose names match an expression."
+    },
+    "respuesta_correcta": "A, C, E"
+  },
+  {
+    "pregunta_numero": 8,
+    "pregunta": "Which action automatically backs up the domain configuration when changes are activated?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Use backup=true in WLST activate.",
+      "B": "Enable Follow Configuration Changes in console.",
+      "C": "Enable Configuration Archive in domain settings.",
+      "D": "Enable backups during server boot."
+    },
+    "respuesta_correcta": "C"
+  },
+  {
+    "pregunta_numero": 9,
+    "pregunta": "Which solution best improves scalability for frequently increasing application loads?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Add a third cluster.",
+      "B": "Change proxy algorithm to weighted.",
+      "C": "Configure dynamic clusters.",
+      "D": "Tune Work Managers.",
+      "E": "Use a hardware load balancer."
+    },
+    "respuesta_correcta": "C"
+  },
+  {
+    "pregunta_numero": 10,
+    "pregunta": "How can you disable inline help for all administrators?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Inline help cannot be disabled.",
+      "B": "Inline help must be disabled per user.",
+      "C": "Disable inline help in console preferences.",
+      "D": "Use WLST to disable inline help."
+    },
+    "respuesta_correcta": "C"
+  },
+  {
+    "pregunta_numero": 11,
+    "pregunta": "Which two methods can be used to create a response file for silent installation?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Install graphically and save the response file.",
+      "B": "Use the sample response file as a template.",
+      "C": "Run RCU to generate it.",
+      "D": "No response file is required.",
+      "E": "Generic installer does not support silent mode."
+    },
+    "respuesta_correcta": "A, B"
+  },
+  {
+    "pregunta_numero": 12,
+    "pregunta": "What is the quickest way to identify servers in Failed health state?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Use Filter in Monitoring > Health tab.",
+      "B": "Check each server individually.",
+      "C": "Write a WLST script.",
+      "D": "Capture a diagnostic snapshot."
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "pregunta_numero": 13,
+    "pregunta": "Which Node Manager properties configuration fulfills the given requirements?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Option A",
+      "B": "Option B",
+      "C": "Option C",
+      "D": "Option D",
+      "E": "Option E"
+    },
+    "respuesta_correcta": "E"
+  },
+  {
+    "pregunta_numero": 14,
+    "pregunta": "Which three statements about WebLogic clusters are true?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Clusters provide transparent failover.",
+      "B": "EJBs can be targeted to a cluster.",
+      "C": "All members must use the same port.",
+      "D": "Replication uses heartbeats.",
+      "E": "Members can be in multiple domains.",
+      "F": "Web apps require a proxy."
+    },
+    "respuesta_correcta": "A, B, F"
+  },
+  {
+    "pregunta_numero": 15,
+    "pregunta": "Where can you find WLDF context IDs?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Events Data Archive.",
+      "B": "Harvested Data Archive.",
+      "C": "Domain log only.",
+      "D": "Server logs contain context IDs.",
+      "E": "They must be translated to transaction IDs."
+    },
+    "respuesta_correcta": "A"
+  },
+  {
+    "pregunta_numero": 16,
+    "pregunta": "Which host and port are used to access an admin-only started application?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Managed server host and port.",
+      "B": "Admin server host and port.",
+      "C": "Managed server host and admin port.",
+      "D": "Admin server host and admin port."
+    },
+    "respuesta_correcta": "C"
+  },
+  {
+    "pregunta_numero": 17,
+    "pregunta": "Which two statements are true about creating a cluster?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Servers must exist before cluster creation.",
+      "B": "Messaging mode must be selected.",
+      "C": "Non-dynamic clusters can be converted later.",
+      "D": "Messaging mode cannot be changed.",
+      "E": "Singleton services must be migrated via WLST."
+    },
+    "respuesta_correcta": "B, C"
+  },
+  {
+    "pregunta_numero": 18,
+    "pregunta": "Which JVM option enables heap dump on OutOfMemoryError?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "-xx:+DumpHeaponoutofmemory",
+      "B": "-xx:+HeapDumponoutofmemoryError -xx:Heapdumppath=D:\\\\hprof-dumps",
+      "C": "-xx:+DumpHeaponoutofmemoryError",
+      "D": "-xx:+HeapdumponoutofMemory",
+      "E": "-xx:+HeapDumpException"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 19,
+    "pregunta": "Which three techniques customize monitoring output?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Sort rows.",
+      "B": "Limit number of rows.",
+      "C": "Change column order.",
+      "D": "View specific time ranges.",
+      "E": "Combine columns."
+    },
+    "respuesta_correcta": "A, B, C"
+  },
+  {
+    "pregunta_numero": 20,
+    "pregunta": "Which WebLogic component allows reuse of COM objects?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Messaging Bridge",
+      "B": "IDL Mapper",
+      "C": "jCOM",
+      "D": "XML Registry",
+      "E": "COM2 Java"
+    },
+    "respuesta_correcta": "E"
+  },
+  {
+    "pregunta_numero": 21,
+    "pregunta": "Which two data source attributes help avoid failures from lost JDBC connections?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Statement Cache Type",
+      "B": "Pool Reserve Mode",
+      "C": "Test Table Name",
+      "D": "Test Connection Mode",
+      "E": "Test Connections on Reserve"
+    },
+    "respuesta_correcta": "C, E"
+  },
+  {
+    "pregunta_numero": 22,
+    "pregunta": "Which three tasks can be performed by Node Manager?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Start a server",
+      "B": "Define a new server",
+      "C": "Host the console",
+      "D": "Restart failed server",
+      "E": "Kill failed applications",
+      "F": "Kill stuck server processes"
+    },
+    "respuesta_correcta": "A, D, E"
+  },
+  {
+    "pregunta_numero": 23,
+    "pregunta": "Which statement is true about shutdown classes?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Can be configured in Configuration Wizard",
+      "B": "Must be in WebLogic classpath",
+      "C": "Can target only one server",
+      "D": "Must not have a main method"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 24,
+    "pregunta": "Which two ways allow adding a new server to an existing non-dynamic cluster?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Configuration Wizard",
+      "B": "Pack and unpack",
+      "C": "Add network channel",
+      "D": "Clone server in console"
+    },
+    "respuesta_correcta": "A, D"
+  },
+  {
+    "pregunta_numero": 25,
+    "pregunta": "Which three options are supported when stopping a running application?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Terminate HTTP sessions immediately.",
+      "B": "Terminate sessions after three minutes.",
+      "C": "Move sessions to database.",
+      "D": "Wait for sessions to time out.",
+      "E": "Allow admin-port-only requests.",
+      "F": "Move in-progress requests."
+    },
+    "respuesta_correcta": "A, D, E"
+  }
+]

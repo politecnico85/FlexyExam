@@ -1,0 +1,335 @@
+[
+  {
+    "pregunta_numero": 101,
+    "pregunta": "What are two benefits of a multitier cluster architecture?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Dynamic clusters only supported",
+      "B": "Remote EJB access blocked",
+      "C": "Each tier scales independently",
+      "D": "Future web clusters can reuse EJB tier",
+      "E": "All servers managed together"
+    },
+    "respuesta_correcta": "D, E"
+  },
+  {
+    "pregunta_numero": 102,
+    "pregunta": "Which column confirms leaked JDBC connections?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "State",
+      "B": "Active Connections Current Count",
+      "C": "Connection Delay Time",
+      "D": "Leaked Connection Count",
+      "E": "Current Capacity"
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "pregunta_numero": 103,
+    "pregunta": "Why does the JVM fail with Invalid initial heap size?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Minimum heap for 64-bit is 64MB",
+      "B": "Min and max heap must match",
+      "C": "Incorrect memory parameter syntax",
+      "D": "Heap must be specified in KB",
+      "E": "Invalid flag format"
+    },
+    "respuesta_correcta": "C"
+  },
+  {
+    "pregunta_numero": 104,
+    "pregunta": "Which two requirements allow reusing an existing JDBC store?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Create JDBC store and use existing",
+      "B": "Same domain name required",
+      "C": "Duplicate JMS and store config",
+      "D": "Must be file based",
+      "E": "Prefix store table with domain name"
+    },
+    "respuesta_correcta": "A, E"
+  },
+  {
+    "pregunta_numero": 105,
+    "pregunta": "What should you do if a managed server reports 'boot identity not valid'?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Allow startup without credentials",
+      "B": "Update boot identity credentials",
+      "C": "Update credentials in start script",
+      "D": "Create boot identity via console",
+      "E": "Create missing boot identity file"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 106,
+    "pregunta": "How should environments with different requirements be implemented?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Single domain with clusters",
+      "B": "Single domain with multiple admin servers",
+      "C": "Single domain with managed servers",
+      "D": "Create three separate domains"
+    },
+    "respuesta_correcta": "C"
+  },
+  {
+    "pregunta_numero": 107,
+    "pregunta": "In which two cases is nmEnroll not required?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Node Manager on same machine as domain creation",
+      "B": "Domain created with unpack on new machine",
+      "C": "Enroll using Administration Console",
+      "D": "Use enrollNodeManager.sh"
+    },
+    "respuesta_correcta": "A, C"
+  },
+  {
+    "pregunta_numero": 108,
+    "pregunta": "Which two statements are true about configuring Node Manager in Configuration Wizard?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Username and password required",
+      "B": "Can choose Node Manager home",
+      "C": "Java or script-based can be selected",
+      "D": "Wizard starts Node Manager automatically"
+    },
+    "respuesta_correcta": "A, D"
+  },
+  {
+    "pregunta_numero": 109,
+    "pregunta": "Which three techniques help reduce log file size?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Increase severity level",
+      "B": "Redirect stdout to log",
+      "C": "Increase rotation time",
+      "D": "Use custom log filter",
+      "E": "Decrease rotation file size"
+    },
+    "respuesta_correcta": "B, C, E"
+  },
+  {
+    "pregunta_numero": 110,
+    "pregunta": "Which three statements are true about Embedded LDAP?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Accessible by external viewer",
+      "B": "Not supported in production",
+      "C": "Uses file system storage",
+      "D": "Uses database storage",
+      "E": "Stores users, groups, roles"
+    },
+    "respuesta_correcta": "A, B, C"
+  },
+  {
+    "pregunta_numero": 111,
+    "pregunta": "Why do existing users see old application version after redeployment?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Cluster allows previous version usage",
+      "B": "Production Redeployment feature",
+      "C": "Redeployment always replaces old version",
+      "D": "New version waits for old sessions"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 112,
+    "pregunta": "Which method has highest precedence when setting deployment name?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Manifest file",
+      "B": "module-name in web.xml",
+      "C": "weblogic.Deployer -name",
+      "D": "Computed from source",
+      "E": "application-name in application.xml"
+    },
+    "respuesta_correcta": "E"
+  },
+  {
+    "pregunta_numero": 113,
+    "pregunta": "Which three steps does an application developer typically code?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Test connection availability",
+      "B": "Add new connection to pool",
+      "C": "Close connection",
+      "D": "Request connection",
+      "E": "Lookup datasource via JNDI"
+    },
+    "respuesta_correcta": "A, D, E"
+  },
+  {
+    "pregunta_numero": 114,
+    "pregunta": "Which two statements about WebLogic transaction management are true?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "JTA configurable at domain, cluster, server",
+      "B": "Acts as transaction manager for resources",
+      "C": "Supports transactional work managers",
+      "D": "Supports transactional clusters",
+      "E": "Supports EJB transactions"
+    },
+    "respuesta_correcta": "A, C"
+  },
+  {
+    "pregunta_numero": 115,
+    "pregunta": "Which two characteristics apply to Reconfiguration Wizard?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Upgrades WLS 9.2+ domains",
+      "B": "Allows domain mode change",
+      "C": "Allows JDK change",
+      "D": "Cannot reconfigure JDBC data sources",
+      "E": "Supports only WLS 10.3.x+ domains"
+    },
+    "respuesta_correcta": "D, E"
+  },
+  {
+    "pregunta_numero": 116,
+    "pregunta": "What happens if Listen Address is not set on admin server?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Startup fails",
+      "B": "Binds to localhost",
+      "C": "Prompts on first startup",
+      "D": "Binds to all interfaces"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 117,
+    "pregunta": "Which three LDAP details must be obtained from administrator?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "User name attribute",
+      "B": "Connection pool size",
+      "C": "Base DN for groups",
+      "D": "Realm name",
+      "E": "Host and port"
+    },
+    "respuesta_correcta": "C, D, E"
+  },
+  {
+    "pregunta_numero": 118,
+    "pregunta": "Which three capabilities do non-default LDAP providers support?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Add user to group",
+      "B": "Create group",
+      "C": "Change password",
+      "D": "Validate password",
+      "E": "Create user",
+      "F": "Identify user groups"
+    },
+    "respuesta_correcta": "B, D, E"
+  },
+  {
+    "pregunta_numero": 119,
+    "pregunta": "Which cluster attribute ensures correct routing for external EJB clients?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Messaging mode",
+      "B": "Cluster address",
+      "C": "Broadcast channel",
+      "D": "Replication channel",
+      "E": "Cluster type"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 120,
+    "pregunta": "Which metric helps detect a possible network issue in a cluster?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Primary session count",
+      "B": "Drop out frequency",
+      "C": "Migration basis",
+      "D": "Health state",
+      "E": "Current heap size"
+    },
+    "respuesta_correcta": "E"
+  },
+  {
+    "pregunta_numero": 121,
+    "pregunta": "Which two statements are true about Log Filters?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Do not require config lock",
+      "B": "Created at domain level",
+      "C": "Console assists creation",
+      "D": "Cannot apply to stdout"
+    },
+    "respuesta_correcta": "B, C"
+  },
+  {
+    "pregunta_numero": 122,
+    "pregunta": "Which two differences exist between Admin and Managed Servers?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Admin manages domain config",
+      "B": "Domain must have both",
+      "C": "Admin keeps domain log",
+      "D": "Managed keeps server log",
+      "E": "Apps deploy only to Managed"
+    },
+    "respuesta_correcta": "C, D"
+  },
+  {
+    "pregunta_numero": 123,
+    "pregunta": "Why do only applications on one server access a CLASSPATH JAR?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "Classpath discovery disabled",
+      "B": "Each machine has its own domain",
+      "C": "Only first server updates CLASSPATH",
+      "D": "Classpath is admin-only"
+    },
+    "respuesta_correcta": "B"
+  },
+  {
+    "pregunta_numero": 124,
+    "pregunta": "Which two explanations justify pool Current Capacity High Count?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "Lower workload now",
+      "B": "Statement cache size is 20",
+      "C": "Pool size increased",
+      "D": "Statement cache is 10",
+      "E": "Pool size decreased",
+      "F": "Higher workload earlier"
+    },
+    "respuesta_correcta": "E, F"
+  },
+  {
+    "pregunta_numero": 125,
+    "pregunta": "Which server will handle the HTTP session after ServerA fails?",
+    "es_seleccion_multiple": false,
+    "opciones": {
+      "A": "ServerD",
+      "B": "ServerB",
+      "C": "None, error occurs",
+      "D": "ServerC",
+      "E": "Any available server"
+    },
+    "respuesta_correcta": "D"
+  },
+  {
+    "pregunta_numero": 126,
+    "pregunta": "Which three dynamic cluster machine distribution options are supported?",
+    "es_seleccion_multiple": true,
+    "opciones": {
+      "A": "All machines in domain",
+      "B": "Machines matching expression",
+      "C": "Percentage of machines",
+      "D": "All machines in subnet",
+      "E": "Single machine"
+    },
+    "respuesta_correcta": "B, D, E"
+  }
+]

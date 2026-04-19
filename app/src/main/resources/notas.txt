@@ -1,0 +1,2 @@
+--inicializar nuevo repositorio
+git init
